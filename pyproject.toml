@@ -1,0 +1,11 @@
+[project]
+name = 'example'
+version = '1.0.0'
+description = 'Example package using the meson-python build backend'
+authors = [
+  {name = 'Au Thor', email = 'author@example.com'},
+]
+
+[build-system]
+build-backend = 'mesonpy'
+requires = ['meson-python']
